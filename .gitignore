@@ -1,0 +1,16 @@
+# Compiled output
+build/
+*.class
+
+# Runtime data written by the server (accounts, tweets, password hashes)
+Server/SAVES/
+
+# Logs
+*.log
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
